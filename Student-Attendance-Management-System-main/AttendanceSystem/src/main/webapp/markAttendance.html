@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Mark Attendance</title>
+    <link rel="stylesheet" href="markStyle.css">
+</head>
+
+<body>
+    <div class="container">
+        <h2>Mark Attendance</h2>
+
+        <form action="MarkAttendance" method="post">
+
+            <label>Student ID</label>
+            <input type="number" name="sid" required>
+            
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required>
+
+            <label>Date</label>
+            <input type="date" name="date" required>
+
+            <label>Status</label>
+            <select name="status" required>
+                <option value="">Select</option>
+                <option value="Present">Present</option>
+                <option value="Absent">Absent</option>
+            </select>
+
+            <input type="submit" value="Submit Attendance">
+        </form>
+    </div>
+</body>
+</html>
